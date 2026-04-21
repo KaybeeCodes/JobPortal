@@ -7,3 +7,12 @@
 [33m[nodemon] watching path(s): *.*[39m
 [33m[nodemon] watching extensions: js,mjs,cjs,json[39m
 [32m[nodemon] starting `node server.js`[39m
+◇ injected env (4) from .env // tip: ⌘ enable debugging { debug: true }
+Server running on port 5000
+Error: bad auth : authentication failed
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+◇ injected env (4) from .env // tip: ⌘ override existing { override: true }
+Server running on port 5000
+MongoDB Connected: ac-xaavpxl-shard-00-02.f0ebsnn.mongodb.net
