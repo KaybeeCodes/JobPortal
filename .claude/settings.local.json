@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(npm create *)",
+      "Bash(npx tailwindcss *)",
+      "Bash(npm run *)",
+      "Bash(node server.js)",
+      "Bash(curl -s http://localhost:5000/api/health)",
+      "Bash(mongod --version)",
+      "Bash(powershell.exe -Command \"Get-Service -Name 'MongoDB' -ErrorAction SilentlyContinue | Select-Object Status, Name\")",
+      "Bash(curl -s http://localhost:5173)"
+    ]
+  }
+}
